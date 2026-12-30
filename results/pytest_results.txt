@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0
+cachedir: .pytest_cache
+rootdir: aml-stream-monitor
+plugins: anyio-4.16.0
+collecting ... collected 6 items
+
+tests/test_api.py::test_home PASSED                                      [ 16%]
+tests/test_api.py::test_valid_transaction PASSED                         [ 33%]
+tests/test_api.py::test_invalid_hour PASSED                              [ 50%]
+tests/test_api.py::test_negative_amount PASSED                           [ 66%]
+tests/test_api.py::test_invalid_country_risk PASSED                      [ 83%]
+tests/test_api.py::test_missing_required_field PASSED                    [100%]
+
+============================== 6 passed in 3.51s ==============================

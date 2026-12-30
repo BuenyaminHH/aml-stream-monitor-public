@@ -1,0 +1,21 @@
+# Virtuelle Python-Umgebung
+.venv/
+venv/
+
+# Python-Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# VS Code und Betriebssystem
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Zugangsdaten und lokale Konfiguration
+.env
+.env.*
+!.env.example
+
+# Temporäre Dateien
+*.log
